@@ -4,3 +4,9 @@
 ^CRAN-SUBMISSION$
 ^LICENSE\.md$
 ^README\.md$
+^doc$
+^Meta$
+^_pkgdown\.yml$
+^docs$
+^pkgdown$
+^\.github$
